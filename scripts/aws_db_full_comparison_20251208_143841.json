@@ -1,0 +1,101 @@
+[
+  {
+    "ticker": "ORCL",
+    "date": "2025-09-09",
+    "year": 2025,
+    "quarter": 2,
+    "aws_db": {
+      "time": 205.18952322006226,
+      "error": null,
+      "outputs": {
+        "prediction": "UP",
+        "confidence": 0.7,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "fmp_api": {
+      "time": 216.63117814064026,
+      "error": null,
+      "outputs": {
+        "prediction": "UP",
+        "confidence": 0.7,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "speedup": 1.0557613992226447,
+    "diff_notes": []
+  },
+  {
+    "ticker": "ADBE",
+    "date": "2025-03-12",
+    "year": 2024,
+    "quarter": 4,
+    "aws_db": {
+      "time": 231.39717507362366,
+      "error": null,
+      "outputs": {
+        "prediction": "DOWN",
+        "confidence": 0.3,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "fmp_api": {
+      "time": 215.08851504325867,
+      "error": null,
+      "outputs": {
+        "prediction": "NEUTRAL",
+        "confidence": 0.4,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "speedup": 0.929520919928361,
+    "diff_notes": [
+      "預測不同 (AWS: DOWN, API: NEUTRAL)",
+      "信心不同 (AWS: 0.3, API: 0.4)"
+    ]
+  },
+  {
+    "ticker": "DAL",
+    "date": "2025-04-09",
+    "year": 2025,
+    "quarter": 1,
+    "aws_db": {
+      "time": 204.9996166229248,
+      "error": null,
+      "outputs": {
+        "prediction": "DOWN",
+        "confidence": 0.3,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "fmp_api": {
+      "time": 188.02040100097656,
+      "error": null,
+      "outputs": {
+        "prediction": "DOWN",
+        "confidence": 0.3,
+        "score": null,
+        "reasoning_summary": null,
+        "bullish_count": 0,
+        "bearish_count": 0
+      }
+    },
+    "speedup": 0.9171744030469104,
+    "diff_notes": []
+  }
+]

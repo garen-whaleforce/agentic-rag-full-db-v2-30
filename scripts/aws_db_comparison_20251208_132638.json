@@ -1,0 +1,432 @@
+[
+  {
+    "ticker": "PLTR",
+    "date": "2025-02-03",
+    "year": 2024,
+    "quarter": 4,
+    "aws_db": {
+      "profile_time": 0.049198150634765625,
+      "profile_data": {
+        "symbol": "PLTR",
+        "company": "Palantir Technologies",
+        "sector": "Technology",
+        "sub_sector": "Software - Infrastructure"
+      },
+      "transcript_dates_time": 0.05285477638244629,
+      "transcript_dates_count": 21,
+      "transcript_time": 0.1402909755706787,
+      "transcript_len": 47020,
+      "financials_time": 1.2848498821258545,
+      "financials_income_count": 4,
+      "total_time": 1.5272068977355957
+    },
+    "fmp_api": {
+      "profile_time": 0.975222110748291,
+      "profile_data": {
+        "company": "Palantir Technologies Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.983184814453125,
+      "transcript_dates_count": 21,
+      "transcript_time": 1.382308006286621,
+      "transcript_len": 47020,
+      "financials_time": 1.0226249694824219,
+      "financials_income_count": 4,
+      "total_time": 4.36337685585022
+    },
+    "speedup": 2.8570960898093376,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "PODD",
+    "date": "2025-05-08",
+    "year": 2025,
+    "quarter": 1,
+    "aws_db": {
+      "profile_time": 0.04206109046936035,
+      "profile_data": {
+        "symbol": "PODD",
+        "company": "Insulet Corporation",
+        "sector": "Healthcare",
+        "sub_sector": "Medical - Devices"
+      },
+      "transcript_dates_time": 0.051438093185424805,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.1359419822692871,
+      "transcript_len": 44945,
+      "financials_time": 0.15096282958984375,
+      "financials_income_count": 4,
+      "total_time": 0.3804190158843994
+    },
+    "fmp_api": {
+      "profile_time": 1.3046700954437256,
+      "profile_data": {
+        "company": "Insulet Corporation",
+        "exchange": "NASDAQ",
+        "sector": "Healthcare",
+        "industry": "Medical - Devices",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.21007204055786133,
+      "transcript_dates_count": 61,
+      "transcript_time": 1.0215518474578857,
+      "transcript_len": 44945,
+      "financials_time": 1.9798216819763184,
+      "financials_income_count": 4,
+      "total_time": 4.516134023666382
+    },
+    "speedup": 11.871472863067211,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "NOW",
+    "date": "2025-04-23",
+    "year": 2025,
+    "quarter": 1,
+    "aws_db": {
+      "profile_time": 0.04813385009765625,
+      "profile_data": {
+        "symbol": "NOW",
+        "company": "ServiceNow",
+        "sector": "Technology",
+        "sub_sector": "Software - Application"
+      },
+      "transcript_dates_time": 0.050498008728027344,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.1374824047088623,
+      "transcript_len": 63546,
+      "financials_time": 0.1386570930480957,
+      "financials_income_count": 4,
+      "total_time": 0.3747828006744385
+    },
+    "fmp_api": {
+      "profile_time": 0.928642988204956,
+      "profile_data": {
+        "company": "ServiceNow, Inc.",
+        "exchange": "NYSE",
+        "sector": "Technology",
+        "industry": "Software - Application",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.21054792404174805,
+      "transcript_dates_count": 51,
+      "transcript_time": 1.4197189807891846,
+      "transcript_len": 63546,
+      "financials_time": 0.9851760864257812,
+      "financials_income_count": 4,
+      "total_time": 3.544100761413574
+    },
+    "speedup": 9.45641250088266,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "IDXX",
+    "date": "2025-08-04",
+    "year": 2025,
+    "quarter": 2,
+    "aws_db": {
+      "profile_time": 0.05101275444030762,
+      "profile_data": {
+        "symbol": "IDXX",
+        "company": "Idexx Laboratories",
+        "sector": "Healthcare",
+        "sub_sector": "Medical - Diagnostics & Research"
+      },
+      "transcript_dates_time": 0.05241703987121582,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.13521289825439453,
+      "transcript_len": 52308,
+      "financials_time": 0.153702974319458,
+      "financials_income_count": 4,
+      "total_time": 0.3923530578613281
+    },
+    "fmp_api": {
+      "profile_time": 0.9405879974365234,
+      "profile_data": {
+        "company": "IDEXX Laboratories, Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Healthcare",
+        "industry": "Medical - Diagnostics & Research",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.2124638557434082,
+      "transcript_dates_count": 62,
+      "transcript_time": 1.0039050579071045,
+      "transcript_len": 52308,
+      "financials_time": 1.1535911560058594,
+      "financials_income_count": 4,
+      "total_time": 3.3105697631835938
+    },
+    "speedup": 8.437731519741767,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "NRG",
+    "date": "2025-05-12",
+    "year": 2025,
+    "quarter": 1,
+    "aws_db": {
+      "profile_time": 0.05389714241027832,
+      "profile_data": {
+        "symbol": "NRG",
+        "company": "NRG Energy",
+        "sector": "Utilities",
+        "sub_sector": "Independent Power Producers"
+      },
+      "transcript_dates_time": 0.05397176742553711,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.1330721378326416,
+      "transcript_len": 42520,
+      "financials_time": 0.15307378768920898,
+      "financials_income_count": 4,
+      "total_time": 0.3940281867980957
+    },
+    "fmp_api": {
+      "profile_time": 1.4957919120788574,
+      "profile_data": {
+        "company": "NRG Energy, Inc.",
+        "exchange": "NYSE",
+        "sector": "Utilities",
+        "industry": "Independent Power Producers",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.3045947551727295,
+      "transcript_dates_count": 74,
+      "transcript_time": 1.3382079601287842,
+      "transcript_len": 42520,
+      "financials_time": 0.9717772006988525,
+      "financials_income_count": 4,
+      "total_time": 4.110391139984131
+    },
+    "speedup": 10.431718536142034,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "DAL",
+    "date": "2025-04-09",
+    "year": 2025,
+    "quarter": 1,
+    "aws_db": {
+      "profile_time": 0.048186302185058594,
+      "profile_data": {
+        "symbol": "DAL",
+        "company": "Delta Air Lines",
+        "sector": "Industrials",
+        "sub_sector": "Airlines, Airports & Air Services"
+      },
+      "transcript_dates_time": 0.047955989837646484,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.14147186279296875,
+      "transcript_len": 54191,
+      "financials_time": 0.13268089294433594,
+      "financials_income_count": 4,
+      "total_time": 0.37031126022338867
+    },
+    "fmp_api": {
+      "profile_time": 0.9749500751495361,
+      "profile_data": {
+        "company": "Delta Air Lines, Inc.",
+        "exchange": "NYSE",
+        "sector": "Industrials",
+        "industry": "Airlines, Airports & Air Services",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.4618511199951172,
+      "transcript_dates_count": 68,
+      "transcript_time": 1.4691219329833984,
+      "transcript_len": 54191,
+      "financials_time": 0.9435970783233643,
+      "financials_income_count": 4,
+      "total_time": 3.849536895751953
+    },
+    "speedup": 10.395408698697784,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "JBHT",
+    "date": "2025-10-15",
+    "year": 2025,
+    "quarter": 3,
+    "aws_db": {
+      "profile_time": 0.04573392868041992,
+      "profile_data": {
+        "symbol": "JBHT",
+        "company": "J.B. Hunt",
+        "sector": "Industrials",
+        "sub_sector": "Integrated Freight & Logistics"
+      },
+      "transcript_dates_time": 0.04711604118347168,
+      "transcript_dates_count": 29,
+      "transcript_time": 0.1378939151763916,
+      "transcript_len": 56080,
+      "financials_time": 0.14044690132141113,
+      "financials_income_count": 4,
+      "total_time": 0.37120509147644043
+    },
+    "fmp_api": {
+      "profile_time": 0.9285979270935059,
+      "profile_data": {
+        "company": "J.B. Hunt Transport Services, Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Industrials",
+        "industry": "Integrated Freight & Logistics",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.23172473907470703,
+      "transcript_dates_count": 29,
+      "transcript_time": 1.2077200412750244,
+      "transcript_len": 56080,
+      "financials_time": 0.9321789741516113,
+      "financials_income_count": 4,
+      "total_time": 3.3002407550811768
+    },
+    "speedup": 8.89061284680853,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "FISV",
+    "date": "2025-10-29",
+    "year": 2025,
+    "quarter": 3,
+    "aws_db": {
+      "profile_time": 0.05034685134887695,
+      "profile_data": {
+        "symbol": "FISV",
+        "company": "Fiserv, Inc.",
+        "sector": "Technology",
+        "sub_sector": "Information Technology Services"
+      },
+      "transcript_dates_time": 0.04755401611328125,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.1378159523010254,
+      "transcript_len": 61156,
+      "financials_time": 0.13663005828857422,
+      "financials_income_count": 4,
+      "total_time": 0.37235593795776367
+    },
+    "fmp_api": {
+      "profile_time": 0.9589040279388428,
+      "profile_data": {
+        "company": "Fiserv, Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.21039390563964844,
+      "transcript_dates_count": 55,
+      "transcript_time": 1.0215098857879639,
+      "transcript_len": 61156,
+      "financials_time": 1.0327110290527344,
+      "financials_income_count": 4,
+      "total_time": 3.2235360145568848
+    },
+    "speedup": 8.65713605169506,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "LLY",
+    "date": "2025-08-07",
+    "year": 2025,
+    "quarter": 2,
+    "aws_db": {
+      "profile_time": 0.05018496513366699,
+      "profile_data": {
+        "symbol": "LLY",
+        "company": "Lilly (Eli)",
+        "sector": "Healthcare",
+        "sub_sector": "Drug Manufacturers - General"
+      },
+      "transcript_dates_time": 0.054595232009887695,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.15279698371887207,
+      "transcript_len": 53954,
+      "financials_time": 0.35757899284362793,
+      "financials_income_count": 4,
+      "total_time": 0.615170955657959
+    },
+    "fmp_api": {
+      "profile_time": 0.9568150043487549,
+      "profile_data": {
+        "company": "Eli Lilly and Company",
+        "exchange": "NYSE",
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - General",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.20573687553405762,
+      "transcript_dates_count": 74,
+      "transcript_time": 1.011880874633789,
+      "transcript_len": 53954,
+      "financials_time": 0.9992210865020752,
+      "financials_income_count": 4,
+      "total_time": 3.173671245574951
+    },
+    "speedup": 5.159006966088859,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  },
+  {
+    "ticker": "ADBE",
+    "date": "2025-03-12",
+    "year": 2024,
+    "quarter": 4,
+    "aws_db": {
+      "profile_time": 0.04333901405334473,
+      "profile_data": {
+        "symbol": "ADBE",
+        "company": "Adobe Inc.",
+        "sector": "Technology",
+        "sub_sector": "Software - Infrastructure"
+      },
+      "transcript_dates_time": 0.04981112480163574,
+      "transcript_dates_count": 35,
+      "transcript_time": 0.1398012638092041,
+      "transcript_len": 56021,
+      "financials_time": 0.1570751667022705,
+      "financials_income_count": 4,
+      "total_time": 0.3900418281555176
+    },
+    "fmp_api": {
+      "profile_time": 1.095837116241455,
+      "profile_data": {
+        "company": "Adobe Inc.",
+        "exchange": "NASDAQ",
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "country": "US"
+      },
+      "transcript_dates_time": 0.21723699569702148,
+      "transcript_dates_count": 80,
+      "transcript_time": 1.0553243160247803,
+      "transcript_len": 56021,
+      "financials_time": 0.9653530120849609,
+      "financials_income_count": 4,
+      "total_time": 3.333765983581543
+    },
+    "speedup": 8.547201204923855,
+    "diff_notes": [
+      "Profile \u8cc7\u6599\u6709\u5dee\u7570"
+    ]
+  }
+]

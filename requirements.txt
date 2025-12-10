@@ -1,0 +1,16 @@
+accelerate
+fastapi
+httpx
+langchain-openai
+neo4j
+numpy
+openai
+pandas
+python-dotenv
+scikit-learn
+torch==2.3.1+cpu
+transformers
+tqdm
+uvicorn[standard]
+psycopg2-binary
+redis>=5.0.0
